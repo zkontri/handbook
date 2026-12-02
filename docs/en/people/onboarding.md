@@ -13,6 +13,10 @@ Welcome to Ultralytics! This guide will help you navigate your first 90 days and
 
     Expect to receive your onboarding materials **5-7 business days** before your start date. Contact the People team immediately if you haven't received everything by this time.
 
+!!! note "Background Check"
+
+    People Operations starts your background check (identity, right-to-work, sanctions screening, and employment history where appropriate) about **2-3 weeks before your start date**. It must be completed before your first day, so respond to any requests from our screening provider promptly.
+
 !!! tip "High-Resolution Hybrid Reminder"
 
     We work where the speed is. If you're within commutable distance of a hub, plan to be onsite every **Tuesday, Wednesday, and Thursday (Anchor Days)** starting Week 1; badge data is reviewed and presence is part of performance. Coordinate travel for Week 1 as needed.
@@ -49,18 +53,18 @@ Welcome to Ultralytics! This guide will help you navigate your first 90 days and
 
 ### Access Setup Sequence
 
-- Expect to first receive an invite at your **personal email** to sign into [Rippling](https://www.rippling.com/) and complete all onboarding steps there (ID verification, profile, benefits, etc.).
-- After Rippling is ready, sign into Slack with your new Ultralytics email so teammates can find you.
+- Expect to first receive an invite at your **personal email** to sign into **Humaans**, our HR system, and complete your onboarding steps there (profile, contract, documents, etc.).
+- After Humaans is ready, sign into Slack with your new Ultralytics email so teammates can find you.
 - Finally, sign up to the [Ultralytics Portal](https://portal.ultralytics.com/signin)—your essential gateway for internal orientation, critical onboarding tasks, and immediate access to core company resources.
 
 ### What to Prepare
 
-| Item                     | Purpose                                        | When Needed |
-| ------------------------ | ---------------------------------------------- | ----------- |
-| **Government-issued ID** | Background check verification                  | Day 1       |
-| **Bank details**         | Payroll setup                                  | First week  |
-| **Emergency contact**    | Update in [Rippling](https://www.rippling.com) | Day 1       |
-| **Questions list**       | Reference during onboarding                    | Day 1       |
+| Item                     | Purpose                                       | When Needed  |
+| ------------------------ | --------------------------------------------- | ------------ |
+| **Government-issued ID** | Background check (completed before you start) | Before start |
+| **Bank details**         | Payroll setup                                 | First week   |
+| **Emergency contact**    | Update in Humaans                             | Day 1        |
+| **Questions list**       | Reference during onboarding                   | Day 1        |
 
 ## First Day 🎉
 
@@ -80,7 +84,7 @@ Welcome to Ultralytics! This guide will help you navigate your first 90 days and
     **Getting your workspace ready:**
 
     - Unbox and configure hardware
-    - Install Rippling MDM on all devices
+    - Join the IT & Compliance onboarding session with the Security & Compliance Team to enroll your device in Ultralytics' MDM and get role-based access
     - Set up Google Workspace, Slack, GitHub
     - Sign up to the [Ultralytics Portal](https://portal.ultralytics.com/signin) post-Slack setup. This is your central operational hub, featuring real-time dashboards, vital onboarding steps, and critical tools.
     - Configure email signature (automated)
@@ -91,7 +95,7 @@ Welcome to Ultralytics! This guide will help you navigate your first 90 days and
 
     **Administrative setup:**
 
-    - Complete Rippling profile
+    - Complete your Humaans profile
     - Review benefits and PTO policy
     - Sign any remaining documents
     - Set up direct deposit
@@ -107,11 +111,13 @@ Welcome to Ultralytics! This guide will help you navigate your first 90 days and
 
     !!! warning "Required Compliance"
 
-        Must be completed on Day 1
+        Start on Day 1. All training and acknowledgments must be completed in [Vanta](https://app.vanta.com/) within **14 days** of your start date.
 
-    - Complete GDPR, CCPA, and security awareness training via [Vanta](https://app.vanta.com/)
+    - Complete CCPA, GDPR, and General Security Awareness training
+    - Complete Secure Code training (YOLO and Platform teams only)
+    - Complete HIPAA Security Awareness training (only if you have access to patient health data: Platform, Client, and Security & Compliance teams)
+    - Read and acknowledge the [Code of Business Conduct and Ethics](../legal/code-of-business-conduct-and-ethics.md) and security policies
     - Review [Security Requirements](../security/employee-security-compliance-requirements.md)
-    - Understand [Code of Conduct](../legal/code-of-business-conduct-and-ethics.md)
     - Review [Social Media Policy](../contributions/social-media-policy.md)
 
 === "Dev Environment (90 min)"
@@ -147,7 +153,7 @@ Welcome to Ultralytics! This guide will help you navigate your first 90 days and
 - **Meet the team**: Schedule 30-min coffee chats with key collaborators
 - **Learn the tech stack**: Read documentation, explore codebase
 - **Embrace AI-First**: Integrate approved AI assistants and automations into your daily toolkit—driving efficiency and accelerating impact
-- **Complete required training**: All compliance modules in Vanta
+- **Complete required training**: All compliance modules and policy acknowledgments in Vanta (due within 14 days of your start date)
 - **Ship your first contribution**: Submit a small PR (documentation fix, test addition, or bug fix)
 
 ### Daily Schedule
@@ -160,7 +166,8 @@ Welcome to Ultralytics! This guide will help you navigate your first 90 days and
 
 ### Week 1 Checklist
 
-- [x] Complete all compliance training in Vanta
+- [x] Complete all compliance training in Vanta (14-day deadline; aim for Week 1)
+- [x] Acknowledge the Code of Business Conduct and Ethics and security policies in Vanta
 - [x] Read handbook: Introduction, Mission & Values, Hardware/Software policies, Development workflow
 - [x] Set up development environment and run tests successfully
 - [x] Meet your immediate team (5-10 people)
@@ -283,7 +290,7 @@ Work with your manager to define specific, measurable goals:
 
 ### End of 90 Days
 
-- **Quarterly performance review** in [Rippling](https://www.rippling.com/) with manager (60 min)
+- **Quarterly performance review** in Humaans with manager (60 min)
     - Review accomplishments against 90-day goals
     - Discuss what's working well and areas for growth
     - Set next quarter goals and development plan
@@ -318,12 +325,12 @@ Work with your manager to define specific, measurable goals:
 
 ### Tools & Access
 
-- **Rippling**: HR, PTO, equipment, compliance training
+- **Humaans**: HR records, onboarding tasks, PTO, and performance reviews
 - **[Google Workspace](https://workspace.google.com/)**: Email, calendar, drive, docs
 - **[Slack](https://ultralytics-work.slack.com/)**: Team communication and collaboration
 - **[GitHub](https://github.com/ultralytics/)**: Code repositories and issues
 - **[Notion](https://www.notion.so)** or **Linear**: Project management and documentation
-- **[Vanta](https://app.vanta.com/)**: Security and compliance training
+- **[Vanta](https://app.vanta.com/)**: Security and compliance training, policy acknowledgments
 
 ### Key Slack Channels
 
@@ -342,7 +349,9 @@ Work with your manager to define specific, measurable goals:
 - **People Team**: Benefits, PTO, policies, personal matters (`#help-people` on Slack)
 - **IT Support**: `#help-it` on Slack
 - **Legal**: [legal@ultralytics.com](mailto:legal@ultralytics.com) for contracts and compliance
-- **Security**: [security@ultralytics.com](mailto:security@ultralytics.com) for incidents
+- **Security**: [security@ultralytics.com](mailto:security@ultralytics.com) or `#compliance` for incidents
+- **Lost or stolen device**: Report immediately (within 24 hours) in `#help-it` and to [security@ultralytics.com](mailto:security@ultralytics.com)
+- **Ethics concerns**: Your manager, the Legal team, or the anonymous form; see [Raising Concerns and Getting Help](../legal/code-of-business-conduct-and-ethics.md#raising-concerns-and-getting-help)
 
 ## Tips for Success 💡
 

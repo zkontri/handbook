@@ -53,8 +53,8 @@ Welcome to Ultralytics! This guide will help you navigate your first 90 days and
 
 ### Access Setup Sequence
 
-- Expect to first receive an invite at your **personal email** to our HR system, where you complete your onboarding steps.
-- Once that's done, sign into Slack with your new Ultralytics email so teammates can find you.
+- You'll first receive an invite at your **personal email** to **Humaans**, our HR and people platform, where you complete your onboarding steps.
+- Next, sign into Slack with your new Ultralytics email so teammates can find you.
 - Finally, sign up to the [Ultralytics Portal](https://portal.ultralytics.com/signin)—your essential gateway for internal orientation, critical onboarding tasks, and immediate access to core company resources.
 
 ### What to Prepare
@@ -70,7 +70,7 @@ Welcome to Ultralytics! This guide will help you navigate your first 90 days and
 
 ### Morning Session (9:00 AM - 12:00 PM)
 
-=== "Welcome Meeting (30 min)"
+=== "Welcome Meeting"
 
     **With your manager:**
 
@@ -79,7 +79,7 @@ Welcome to Ultralytics! This guide will help you navigate your first 90 days and
     - First week schedule review
     - Anchor Day expectations (Tue/Wed/Thu onsite) and badge process
 
-=== "IT Setup (60 min)"
+=== "IT Setup"
 
     **Getting your workspace ready:**
 
@@ -91,7 +91,7 @@ Welcome to Ultralytics! This guide will help you navigate your first 90 days and
 
     Need help? Post in the `#help-it` Slack channel for fastest response.
 
-=== "People Onboarding (45 min)"
+=== "People Onboarding"
 
     **Administrative setup:**
 
@@ -102,12 +102,12 @@ Welcome to Ultralytics! This guide will help you navigate your first 90 days and
 
 ### Afternoon Session (1:00 PM - 5:00 PM)
 
-=== "Team Lunch (60 min)"
+=== "Team Lunch"
 
     **Onsite:** Join team at local restaurant or office kitchen
     **Remote:** Virtual coffee chat
 
-=== "Security Training (60 min)"
+=== "Security Training"
 
     !!! warning "Required Compliance"
 
@@ -119,7 +119,7 @@ Welcome to Ultralytics! This guide will help you navigate your first 90 days and
     - Review [Security Requirements](../security/employee-security-compliance-requirements.md)
     - Review [Social Media Policy](../contributions/social-media-policy.md)
 
-=== "Dev Environment (90 min)"
+=== "Dev Environment"
 
     **For engineering roles:**
 
@@ -161,11 +161,11 @@ Welcome to Ultralytics! This guide will help you navigate your first 90 days and
 
 - **Tue/Wed/Thu (Anchor Days)**: Onsite, synchronous collaboration; attend standups, whiteboard sessions, and pair/debug in person. Default to in-office working hours aligned to your hub’s local time.
 - **Mon/Fri**: Flex for deep work and async coordination unless launch weeks require additional onsite collaboration.
-- **Daily rituals**: Morning standup (15 min) for progress/blockers; 4-6 hours of focus time; team lunch on Wednesdays (Ultralytics-paid for in-office employees); **1:1 with manager** (Friday, 30 min) to review the week and plan next steps.
+- **Daily rituals**: Morning standup for progress/blockers; 4-6 hours of focus time; team lunch on Wednesdays (Ultralytics-paid for in-office employees); **1:1 with manager** (Friday) to review the week and plan next steps.
 
 ### Week 1 Checklist
 
-- [x] Complete all compliance training in Vanta (14-day deadline; aim for Week 1)
+- [x] Complete all compliance training in Vanta (14-day deadline)
 - [x] Acknowledge the Code of Business Conduct and Ethics and security policies in Vanta
 - [x] Read handbook: Introduction, Mission & Values, Hardware/Software policies, Development workflow
 - [x] Set up development environment and run tests successfully
@@ -289,7 +289,7 @@ Work with your manager to define specific, measurable goals:
 
 ### End of 90 Days
 
-- **Quarterly performance review** in Humaans with manager (60 min)
+- **Quarterly performance review** in Humaans with manager
     - Review accomplishments against 90-day goals
     - Discuss what's working well and areas for growth
     - Set next quarter goals and development plan

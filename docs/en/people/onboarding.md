@@ -15,7 +15,7 @@ Welcome to Ultralytics! This guide will help you navigate your first 90 days and
 
 !!! note "Background Check"
 
-    People Operations starts your background check (identity, right-to-work, sanctions screening, and employment history where appropriate) about **2-3 weeks before your start date**. It must be completed before your first day, so respond to any requests from our screening provider promptly.
+    People Operations starts your background check about **2-3 weeks before your start date**. It must be completed before your first day, so respond to any requests from our screening provider promptly.
 
 !!! tip "High-Resolution Hybrid Reminder"
 
@@ -53,18 +53,18 @@ Welcome to Ultralytics! This guide will help you navigate your first 90 days and
 
 ### Access Setup Sequence
 
-- Expect to first receive an invite at your **personal email** to sign into **Humaans**, our HR system, and complete your onboarding steps there (profile, contract, documents, etc.).
-- After Humaans is ready, sign into Slack with your new Ultralytics email so teammates can find you.
+- Expect to first receive an invite at your **personal email** to our HR system, where you complete your onboarding steps.
+- Once that's done, sign into Slack with your new Ultralytics email so teammates can find you.
 - Finally, sign up to the [Ultralytics Portal](https://portal.ultralytics.com/signin)—your essential gateway for internal orientation, critical onboarding tasks, and immediate access to core company resources.
 
 ### What to Prepare
 
-| Item                     | Purpose                                       | When Needed  |
-| ------------------------ | --------------------------------------------- | ------------ |
-| **Government-issued ID** | Background check (completed before you start) | Before start |
-| **Bank details**         | Payroll setup                                 | First week   |
-| **Emergency contact**    | Update in Humaans                             | Day 1        |
-| **Questions list**       | Reference during onboarding                   | Day 1        |
+| Item                             | Purpose                                                          | When Needed  |
+| -------------------------------- | ---------------------------------------------------------------- | ------------ |
+| **Background check information** | Requested by our screening provider (completed before you start) | Before start |
+| **Bank details**                 | Payroll setup                                                    | First week   |
+| **Emergency contact**            | Update in Humaans                                                | Day 1        |
+| **Questions list**               | Reference during onboarding                                      | Day 1        |
 
 ## First Day 🎉
 
@@ -114,8 +114,7 @@ Welcome to Ultralytics! This guide will help you navigate your first 90 days and
         Start on Day 1. All training and acknowledgments must be completed in [Vanta](https://app.vanta.com/) within **14 days** of your start date.
 
     - Complete CCPA, GDPR, and General Security Awareness training
-    - Complete Secure Code training (YOLO and Platform teams only)
-    - Complete HIPAA Security Awareness training (only if you have access to patient health data: Platform, Client, and Security & Compliance teams)
+    - Complete any role-based training assigned to you, such as Secure Code or HIPAA Security Awareness
     - Read and acknowledge the [Code of Business Conduct and Ethics](../legal/code-of-business-conduct-and-ethics.md) and security policies
     - Review [Security Requirements](../security/employee-security-compliance-requirements.md)
     - Review [Social Media Policy](../contributions/social-media-policy.md)
